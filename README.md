@@ -1,29 +1,32 @@
 # AP2 Trainer
 
-Persönliche Lernanwendung zur Vorbereitung im Bereich Fachinformatik Systemintegration.
+Lern-App zur Vorbereitung auf die IHK-Abschlussprüfung Teil 2 für Fachinformatiker für Systemintegration.
 
-## Enthaltene Funktionen
+**Live-Demo:** [tayyareren.github.io/ap2-trainer](https://tayyareren.github.io/ap2-trainer/) – läuft direkt im Browser, auch auf dem Smartphone.
+
+## Funktionen
 
 - Quiz mit direkter Rückmeldung und Erklärungen
-- Karteikarten und wiederkehrende Lernsitzungen
+- Karteikarten mit Leitner-System und täglichem Lernpensum
 - Subnetting-Aufgaben mit Netzadresse, Broadcast und Hostbereich
 - Prüfungssimulation
-- Lernfortschritt sowie JSON-Export und -Import
+- Lernfortschritt mit JSON-Export und -Import
 
-## Start
+## Technik
 
-1. **Code → Download ZIP** auswählen und das Archiv entpacken.
-2. Im Ordner `AP2 Treiner` die Datei `index.html (2).html` in einem aktuellen Browser öffnen.
-3. JavaScript muss aktiviert sein. Der Export entpackt eingebettete Ressourcen beim Start.
+- HTML, CSS und JavaScript ohne Build-Schritt
+- Lernstand wird lokal im Browser gespeichert (`localStorage`) – keine Anmeldung, keine Daten auf einem Server
+- Für einen Gerätewechsel den Lernstand in der App exportieren und auf dem neuen Gerät importieren
 
-## Technischer Aufbau
+## Lokal starten
 
-Die Anwendung liegt als gebündelter HTML-Export mit eingebetteten Ressourcen vor. Das Repository enthält aktuell kein separates Entwicklungsprojekt mit Build-Konfiguration.
+1. **Code → Download ZIP** auswählen und entpacken.
+2. `index.html` im Browser öffnen.
 
-Der Lernstand wird über `localStorage` im jeweiligen Browser gespeichert. Für einen Browser- oder Gerätewechsel den Lernstand in der Anwendung exportieren und anschließend importieren. Das Löschen der Browserdaten kann den gespeicherten Lernstand entfernen.
+## Hinweis
 
-## Einordnung
+Persönliches Lernprojekt, kein offizielles Angebot der IHK. Die Fragen dienen dem Üben.
 
-Eigenes Lernprojekt; kein offizielles IHK-Angebot. Fragen, Erklärungen und die Simulation dienen dem Üben.
+---
 
-[Weitere Projekte](https://github.com/TayyarEren/tayyareren/blob/main/PROJEKTE.md)
+Entwickelt von [Tayyar Eren](https://github.com/TayyarEren) · [Portfolio](https://tayyareren.github.io/portfolio/)
